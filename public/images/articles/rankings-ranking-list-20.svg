@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#f0fdfa"/>
+  <rect x="48" y="54" width="704" height="342" rx="18" fill="#ffffff" stroke="#14b8a6" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="545" y="135" width="150" height="190" rx="12" fill="#f8fafc" stroke="#14b8a6" stroke-opacity="0.35"/>
+      <rect x="568" y="209" width="24" height="96" rx="4" fill="#14b8a6" opacity="0.5"/>
+      <rect x="608" y="186" width="24" height="119" rx="4" fill="#0f766e" opacity="0.8"/>
+      <rect x="648" y="167" width="24" height="138" rx="4" fill="#0f766e"/>
+  <text x="86" y="130" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f766e">RANKINGS · 机场排行 · #82</text>
+  <text x="86" y="200" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#0f172a">2026 综合评分 9.3 分以上精选机场榜</text>
+  <text x="86" y="252" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#475569">基于 16 家品牌的价格、月度流量、单 GB 均价与线路类型整理的专…</text>
+  <rect x="86" y="302" width="168" height="34" rx="17" fill="#0f766e"/>
+  <text x="170" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">vpngofast.top</text>
+</svg>

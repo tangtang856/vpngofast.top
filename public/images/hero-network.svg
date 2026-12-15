@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" rx="16" fill="#f8fafc"/>
+  <path d="M120 200 L300 110 L500 130 M120 200 L300 200 L500 200 M120 200 L300 290 L500 270" stroke="#cbd5e1" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+  <rect x="44" y="166" width="120" height="68" rx="12" fill="#1d4ed8"/>
+  <text x="104" y="205" text-anchor="middle" font-family="system-ui, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#ffffff">本地设备</text>
+  <rect x="240" y="76" width="136" height="64" rx="12" fill="#0f766e"/>
+  <text x="308" y="113" text-anchor="middle" font-family="system-ui, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#ffffff">IEPL / IPLC 专线</text>
+  <rect x="240" y="168" width="136" height="64" rx="12" fill="#0284c7"/>
+  <text x="308" y="205" text-anchor="middle" font-family="system-ui, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#ffffff">多线 BGP 中转</text>
+  <rect x="240" y="260" width="136" height="64" rx="12" fill="#475569"/>
+  <text x="308" y="297" text-anchor="middle" font-family="system-ui, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#ffffff">客户端规则分流</text>
+  <rect x="448" y="96" width="148" height="208" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="522" y="138" text-anchor="middle" font-family="system-ui, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#0f172a">目标服务与地区</text>
+  <text x="522" y="176" text-anchor="middle" font-family="system-ui, PingFang SC, sans-serif" font-size="13" fill="#475569">香港 / 台湾 / 日本</text>
+  <text x="522" y="208" text-anchor="middle" font-family="system-ui, PingFang SC, sans-serif" font-size="13" fill="#475569">新加坡 / 美国节点</text>
+  <text x="522" y="246" text-anchor="middle" font-family="system-ui, PingFang SC, sans-serif" font-size="13" fill="#0f766e">办公 · 流媒体 · AI</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#f5f3ff"/>
+  <rect x="48" y="54" width="704" height="342" rx="18" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M520 310 Q 590 229, 640 289 T 720 239" stroke="#6d28d9" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <circle cx="720" cy="239" r="8" fill="#8b5cf6"/>
+  <text x="86" y="130" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#6d28d9">RECOMMENDATIONS · 机场推荐 · #48</text>
+  <text x="86" y="200" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#0f172a">支持 VLESS 协议的机场推荐：微风网络与…</text>
+  <text x="86" y="252" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#475569">围绕「支持 VLESS 协议的机场推荐：微风网络与暮光网络对比」，对…</text>
+  <rect x="86" y="302" width="168" height="34" rx="17" fill="#6d28d9"/>
+  <text x="170" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">vpngofast.top</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#fffbeb"/>
+  <rect x="48" y="54" width="704" height="342" rx="18" fill="#ffffff" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M520 310 Q 590 224, 640 284 T 720 244" stroke="#b45309" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <circle cx="720" cy="244" r="8" fill="#f59e0b"/>
+  <text x="86" y="130" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#b45309">TUTORIALS · 使用教程 · #153</text>
+  <text x="86" y="200" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#0f172a">Windows 端 Clash Verge …</text>
+  <text x="86" y="252" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#475569">详细图文步骤讲解在 Windows 平台上使用 Clash Verg…</text>
+  <rect x="86" y="302" width="168" height="34" rx="17" fill="#b45309"/>
+  <text x="170" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">vpngofast.top</text>
+</svg>

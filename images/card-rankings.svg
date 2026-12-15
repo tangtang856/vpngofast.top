@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#f0fdfa"/>
+  <rect x="60" y="70" width="680" height="310" rx="20" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+  <text x="110" y="150" font-family="system-ui, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0f766e">RANKINGS</text>
+  <text x="110" y="215" font-family="system-ui, PingFang SC, sans-serif" font-size="40" font-weight="800" fill="#0f172a">机场 VPN 综合排行</text>
+  <text x="110" y="268" font-family="system-ui, PingFang SC, sans-serif" font-size="22" fill="#475569">晚高峰可用率 · 延迟波动 · 解锁与透明度</text>
+  <rect x="540" y="150" width="130" height="170" rx="12" fill="#f1f5f9"/>
+  <rect x="560" y="250" width="22" height="50" rx="4" fill="#94a3b8"/>
+  <rect x="594" y="210" width="22" height="90" rx="4" fill="#0f766e"/>
+  <rect x="628" y="175" width="22" height="125" rx="4" fill="#1d4ed8"/>
+</svg>

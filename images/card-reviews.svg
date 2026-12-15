@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#f8fafc"/>
+  <rect x="60" y="70" width="680" height="310" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="110" y="150" font-family="system-ui, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0284c7">REVIEWS</text>
+  <text x="110" y="215" font-family="system-ui, PingFang SC, sans-serif" font-size="40" font-weight="800" fill="#0f172a">机场节点深度测评</text>
+  <text x="110" y="268" font-family="system-ui, PingFang SC, sans-serif" font-size="22" fill="#475569">线路架构 · 晚高峰吞吐 · 套餐性价比拆解</text>
+  <path d="M110 320 L260 320 L310 290 L380 330 L450 280 L540 310" stroke="#0284c7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

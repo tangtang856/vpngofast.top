@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#f1f5f9"/>
+  <rect x="60" y="70" width="680" height="310" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="110" y="150" font-family="system-ui, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#4338ca">KNOWLEDGE BASE</text>
+  <text x="110" y="215" font-family="system-ui, PingFang SC, sans-serif" font-size="40" font-weight="800" fill="#0f172a">协议与线路知识库</text>
+  <text x="110" y="268" font-family="system-ui, PingFang SC, sans-serif" font-size="22" fill="#475569">直连 · 中转 · IEPL 专线 · SS / Trojan / VLESS</text>
+</svg>

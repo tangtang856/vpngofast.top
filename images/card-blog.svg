@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#f8fafc"/>
+  <rect x="60" y="70" width="680" height="310" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="110" y="150" font-family="system-ui, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#334155">BLOG &amp; GUIDES</text>
+  <text x="110" y="215" font-family="system-ui, PingFang SC, sans-serif" font-size="40" font-weight="800" fill="#0f172a">专题观察与实用技巧</text>
+  <text x="110" y="268" font-family="system-ui, PingFang SC, sans-serif" font-size="22" fill="#475569">避坑清单 · 续费策略 · 故障排查 · 安全建议</text>
+</svg>
