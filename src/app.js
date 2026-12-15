@@ -384,6 +384,7 @@
     }).join('');
 
     var mobileHtml = NAV_ITEMS.concat([
+      { label: '机场对比器', route: '/compare' },
       { label: '站内搜索', route: '/search' },
       { label: '关于我们', route: '/about' },
       { label: '联系我们', route: '/contact' },
@@ -397,6 +398,7 @@
       '<a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">VG</span><span>' + SITE.name + '</span></a>' +
       '<nav class="nav-links" aria-label="主导航">' + navHtml + '</nav>' +
       '<div class="header-actions">' +
+      '<a class="btn btn-secondary" href="#/compare" style="padding:0.45rem 0.85rem;font-size:0.88rem;">⚖️ 机场对比器</a>' +
       '<button type="button" class="btn btn-primary" id="contact-modal-btn" style="padding:0.45rem 0.85rem;font-size:0.88rem;">💬 联络我们</button>' +
       '<a class="btn btn-secondary" href="#/search" style="padding:0.45rem 0.85rem;font-size:0.88rem;">🔍 搜索</a>' +
       '<button type="button" class="mobile-toggle" id="mobile-menu-btn" aria-expanded="false">菜单</button></div></div>' +
@@ -750,6 +752,103 @@
     };
   }
 
+  function renderCompare() {
+    var optionsHtml = function (selectedId) {
+      return BRANDS.map(function (b) {
+        return '<option value="' + b.id + '"' + (b.id === selectedId ? ' selected' : '') + '>#' + b.rank + ' ' + esc(b.name) + ' (' + esc(b.price) + ')</option>';
+      }).join('');
+    };
+
+    return {
+      title: '机场对比器 - 16 款机场价格流量线路在线横向对比 | ' + SITE.name,
+      description: '自由挑选 2 至 4 家机场 VPN 品牌进行并排横向对比，直观对比起步价格、月度流量、单 GB 均价、线路架构、优惠码与适用人群。',
+      keywords: '机场对比器,机场VPN对比,机场价格对比,专线机场对比,首选机场VPN推荐',
+      html:
+        '<div class="container">' +
+        '<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="#/">首页</a></li><li><span>机场对比器</span></li></ol></nav>' +
+        '<section class="page-banner"><span class="badge">交互工具 · 16 家品牌自由对比</span><h1>机场对比器</h1><p>任选最多 4 家机场品牌进行并排参数对比，快速看清价格、月度流量、线路架构与专属福利差异。</p></section>' +
+        '<section class="article-panel" style="margin-top:0;">' +
+        '<div class="compare-toolbar">' +
+        '<div class="compare-presets">' +
+        '<strong style="font-size:0.88rem;">快捷方案：</strong>' +
+        '<button type="button" class="btn btn-secondary" style="padding:0.35rem 0.7rem;font-size:0.82rem;" data-cmp-preset="breezenet,flycat,firefly,flyv">10元内高性价比</button>' +
+        '<button type="button" class="btn btn-secondary" style="padding:0.35rem 0.7rem;font-size:0.82rem;" data-cmp-preset="breezenet,worryfree,flashleap,invisible">IEPL / IPLC 专线</button>' +
+        '<button type="button" class="btn btn-secondary" style="padding:0.35rem 0.7rem;font-size:0.82rem;" data-cmp-preset="ttyjsq,dalaoyun,twilight,wavenet">不限流量 & 主力档</button>' +
+        '</div>' +
+        '<div class="compare-selects">' +
+        '<div class="compare-select-group"><label for="cmp-1">对比品牌 1</label><select id="cmp-1">' + optionsHtml('breezenet') + '</select></div>' +
+        '<div class="compare-select-group"><label for="cmp-2">对比品牌 2</label><select id="cmp-2">' + optionsHtml('dalaoyun') + '</select></div>' +
+        '<div class="compare-select-group"><label for="cmp-3">对比品牌 3</label><select id="cmp-3">' + optionsHtml('invisible') + '</select></div>' +
+        '<div class="compare-select-group"><label for="cmp-4">对比品牌 4</label><select id="cmp-4">' + optionsHtml('ttyjsq') + '</select></div>' +
+        '</div></div>' +
+        '<div class="table-wrap" id="compare-result-wrap"></div>' +
+        '</section></div>',
+      afterMount: function () {
+        var ids = ['cmp-1', 'cmp-2', 'cmp-3', 'cmp-4'];
+        var wrap = document.getElementById('compare-result-wrap');
+
+        function findBrand(id) {
+          return BRANDS.filter(function (b) { return b.id === id; })[0] || BRANDS[0];
+        }
+
+        function renderMatrix() {
+          if (!wrap) return;
+          var selected = ids.map(function (elId) {
+            var el = document.getElementById(elId);
+            return findBrand(el ? el.value : '');
+          });
+
+          var thCells = selected.map(function (b) {
+            return '<td><strong>#' + b.rank + ' ' + esc(b.name) + '</strong></td>';
+          }).join('');
+
+          var rows = [
+            ['线路架构', function (b) { return '<span class="badge">' + esc(b.line) + '</span>'; }],
+            ['起步价格', function (b) { return '<strong>' + esc(b.price) + '</strong>'; }],
+            ['月度流量', function (b) { return esc(b.traffic); }],
+            ['单 GB 均价', function (b) { return esc(b.unitPrice); }],
+            ['综合评分', function (b) { return '<span class="badge badge-accent">★ ' + esc(b.score) + '</span>'; }],
+            ['优惠码 / 福利', function (b) { return b.coupon ? '<span class="coupon-tag">' + esc(b.coupon) + '</span>' : '—'; }],
+            ['适合人群', function (b) { return esc(b.audience); }],
+            ['核心特点', function (b) { return '<span style="font-size:0.86rem;color:var(--text-secondary);">' + esc(b.summary) + '</span>'; }],
+            ['详情与直达', function (b) {
+              return '<div style="display:flex;flex-wrap:wrap;gap:0.4rem;">' +
+                '<a class="btn btn-secondary" style="padding:0.35rem 0.65rem;font-size:0.82rem;" href="#/reviews/brand-review-' + b.rank + '">深度测评</a>' +
+                '<a class="btn btn-primary" style="padding:0.35rem 0.7rem;font-size:0.82rem;" href="' + esc(b.affUrl) + '" target="_blank" rel="nofollow sponsored noopener noreferrer">官网 →</a></div>';
+            }],
+          ];
+
+          var bodyHtml = rows.map(function (r) {
+            return '<tr><th>' + r[0] + '</th>' + selected.map(function (b) { return '<td>' + r[1](b) + '</td>'; }).join('') + '</tr>';
+          }).join('');
+
+          wrap.innerHTML =
+            '<table class="compare-matrix-table">' +
+            '<thead><tr><th>对比维度</th>' + thCells + '</tr></thead>' +
+            '<tbody>' + bodyHtml + '</tbody></table>';
+        }
+
+        ids.forEach(function (elId) {
+          var el = document.getElementById(elId);
+          if (el) el.addEventListener('change', renderMatrix);
+        });
+
+        document.querySelectorAll('[data-cmp-preset]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var parts = (btn.getAttribute('data-cmp-preset') || '').split(',');
+            ids.forEach(function (elId, i) {
+              var el = document.getElementById(elId);
+              if (el && parts[i]) el.value = parts[i];
+            });
+            renderMatrix();
+          });
+        });
+
+        renderMatrix();
+      },
+    };
+  }
+
   function renderAbout() {
     return {
       title: '关于我们 | ' + SITE.name,
@@ -846,6 +945,7 @@
 
   function resolveView(path, params) {
     if (path === '/' || path === '') return renderHome();
+    if (path === '/compare') return renderCompare();
     if (path === '/about') return renderAbout();
     if (path === '/contact') return renderContact();
     if (path === '/privacy') return renderPrivacy();
